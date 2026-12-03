@@ -1,0 +1,2 @@
+---
+**A.Y.U. | Shadow** · [Mathematical Paper (`docs/AYU_COGNITIVE_PAPER.md`)](https://github.com/AyuGod/ayu/blob/master/docs/AYU_COGNITIVE_PAPER.md) · [Contributing (`CONTRIBUTING.md`)](https://github.com/AyuGod/ayu/blob/master/CONTRIBUTING.md) · [Security (`SECURITY.md`)](https://github.com/AyuGod/ayu/blob/master/SECURITY.md) · [License (`LICENSE.md`)](https://github.com/AyuGod/ayu/blob/master/LICENSE.md) · [Issues](https://github.com/AyuGod/ayu/issues)

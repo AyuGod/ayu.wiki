@@ -41,7 +41,7 @@ Implemented in `src/brain/awareness/proactive/emotion.py`:
 
 | Subdirectory | Signals & Responsibilities |
 |---|---|
-| `communication/` | Incoming chat/email/call activity signals |
+| `communication/` | `social_signals.py` (`CommunicationSocialSignals`) — call start/end wrap-ups and `from_cognitive_delivery()` surfacing `[CATEGORY]` + 1-line `summary` from `InformativeMessageDetector` |
 | `environmental/` | Ambient/hardware context signals |
 | `sensory/` | Microphone/camera/screen activity |
 | `system/` | `runtime_signals.py` (`SystemRuntimeSignals`) — RAM/CPU/Battery/Disk thresholds via `psutil`, `ActionGate.register_default_security_alert_callback(emit_security_alert_signal)`, and async job completion notices |

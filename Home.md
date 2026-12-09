@@ -43,6 +43,7 @@ flowchart LR
 | **Overview** | [[Architecture Overview\|Architecture-Overview]] | Annotated `src/` layout, `src/core/`, and `src/helpers/` agent runtime |
 | **Cognitive Core** | [[Cognitive Engine\|Cognitive-Engine]] | 7-layer cognitive cascade across 11 `src/brain/cognitive/` subpackages |
 | **Cognitive Core** | [[Proactive Awareness & Affect\|Proactive-Awareness-and-Affect]] | `ProactiveAdapter`, PAD affect, 6 drives, MAUA social policy, and signal producers |
+| **Cognitive Core** | [[Human Intrinsics & Roadmap\|Human-Intrinsics-and-Roadmap]] | Current (`C-INTRINSICS.md`) & upcoming (`F-INTRINSICS.md`) human intrinsics, common sense, and PR roadmap |
 | **Cognitive Core** | [[Memory System & Vault\|Memory-System-and-Vault]] | M1–M7 memory subsystems, `VaultManager`, `memory.db`, and `vault/raw/` |
 | **Sensory Core** | [[Speech, Audio & Addressee Gates\|Speech-Audio-and-Addressee-Gates]] | `LiveSessionEngine`, `gemini.py`, `EchoGuard`, VAD, speaker verification, and tone |
 | **UI & Embodiment** | [[3D Avatar & Studio Dashboard\|3D-Avatar-and-Studio-Dashboard]] | `src/face/` (`model.glb`, `VisemeStream`) and `src/dashboard.ts/` (`DashWindow`) |
